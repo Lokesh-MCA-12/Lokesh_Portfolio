@@ -1,0 +1,1608 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lokesh R | Data Engineer Portfolio</title>
+    
+    <!-- Meta tags for SEO -->
+    <meta name="description" content="Professional portfolio of Lokesh R, an aspiring Data Engineer, AI Engineer, and Software Developer. Discover projects, skills, and experience.">
+    <meta name="keywords" content="Lokesh R, Data Engineer, AI Engineer, Software Developer, Machine Learning, Computer Vision, Donut Tech, Portfolio">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    
+    <!-- Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Canvas Background for Particle Network (Interactive) -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Custom Cursor Glow -->
+    <div class="cursor-glow" id="cursor-glow"></div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-symbol">&lt;L/&gt;</span> Lokesh R
+            </a>
+            
+            <button class="mobile-menu-toggle" id="menu-toggle" aria-label="Toggle Navigation Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#certifications" class="nav-link">Certifications</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+        <div class="container hero-container-grid reveal">
+            <div class="hero-content">
+                <div class="badge-accent">Available for Opportunities</div>
+                <h1 class="hero-name">Lokesh R</h1>
+		<h2 class="hero-title">
+    		    I build <span class="typewriter" id="typewriter-text" data-words='["scalable data pipelines.", "cloud data solutions.", "reliable ETL/ELT workflows."]'></span>
+		</h2>
+		<p class="hero-tagline">
+    		   <strong> Data Engineer </strong> specializing in Azure, Microsoft Fabric, Databricks, Python, SQL, and PySpark. Skilled in building scalable ETL/ELT pipelines and Lakehouse solutions, transforming raw data into reliable, analytics-ready insights.
+
+<strong style="display: block; margin-top: 10px;">
+        🏆 Microsoft Certified: DP-600 | DP-700 | DP-800 | DP-900 ☁️
+    </strong>
+		</p>
+                
+                <div class="hero-actions">
+                    <a href="Lokesh_Resume.pdf" class="btn btn-primary" download="Lokesh_Resume.pdf">
+                        <i class="fa-solid fa-file-arrow-down"></i> Download Resume
+                    </a>
+                    <div class="social-links">
+                        <a href="https://github.com/Lokesh-MCA-12" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/lokesh-engineer-12r/" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://www.instagram.com/its._.lokeshh?stkn=MW5udzhmMWRtNjZqcQ==" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Instagram">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a href="https://x.com/Lokeshravi03" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="X (Twitter)">
+                            <i class="fa-brands fa-x-twitter"></i>
+                        </a>
+                        <a href="mailto:lokeshdeveloper12@gmail.com" class="social-icon" aria-label="Email">
+                            <i class="fa-solid fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image-area">
+                <div class="hero-avatar-wrapper">
+                    <img src="profile.jpg" alt="Lokesh R" class="hero-avatar">
+                    <div class="avatar-glow-ring"></div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-down">
+            <a href="#about" aria-label="Scroll Down">
+                <span class="mouse">
+                    <span class="wheel"></span>
+                </span>
+                <span class="arrow-down"></span>
+            </a>
+        </div>
+    </header>
+
+    <!-- About Me Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">Get To Know Me</span>
+                <h2 class="section-title">About Me</h2>
+                <div class="title-underline"></div>
+            </div>
+            
+            <div class="about-grid reveal">
+                <div class="about-info">
+                    <p class="bio-text">
+    			I am a <strong>Data Engineer</strong> with a strong foundation in cloud data engineering and data processing, backed by a <strong>Master of Computer Applications (MCA)</strong> with a CGPA of 9.2. I specialize in building <strong>scalable data pipelines, reliable ETL/ELT workflows, and cloud-based data solutions</strong>.
+		    </p>
+
+		    <p class="bio-text"> During my internship at <strong>Donut Tech</strong>, I gained hands-on experience building data-driven solutions, optimizing SQL queries, and developing data processing workflows. I am passionate about building <strong>scalable data pipelines and reliable cloud data solutions</strong>. </p>
+                    
+                    <div class="info-metrics">
+                        <div class="metric-card">
+                            <span class="metric-val">9.2</span>
+                            <span class="metric-label">MCA CGPA</span>
+                        </div>
+                        <div class="metric-card">
+                            <span class="metric-val">5+</span>
+                            <span class="metric-label">Key Projects</span>
+                        </div>
+                        <div class="metric-card">
+                            <span class="metric-val">6</span>
+                            <span class="metric-label">Months Intern Experience</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-details">
+                    <h3 class="details-title">My Professional Core</h3>
+                    <ul class="about-checklist">
+                        <li>
+                            <i class="fa-solid fa-circle-check checklist-icon"></i>
+                            <div>
+                                <strong>Data Engineering:</strong> Building scalable data pipelines, ETL/ELT workflows, and reliable data processing solutions using Python, SQL, and Apache Spark.
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-circle-check checklist-icon"></i>
+                            <div>
+                                <strong>Azure & Fabric:</strong> Developing cloud-based data solutions with Azure Data Factory, Microsoft Fabric, Databricks, ADLS Gen2, and Azure SQL.
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-circle-check checklist-icon"></i>
+                            <div>
+                                <strong>Data Transformation:</strong> Applying data cleansing, transformation, validation, optimization, and models to create analytics-ready datasets.
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical Skills Section -->
+    <section id="skills" class="section alt-bg">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">What I Bring to the Table</span>
+                <h2 class="section-title">Technical Skills</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="skills-grid reveal">
+                <!-- Skill Category: Programming -->
+                <div class="skill-card">
+                    <div class="skill-card-icon">
+                        <i class="fa-solid fa-code"></i>
+                    </div>
+                    <h3>Programming</h3>
+                    <ul class="skill-list">
+                        <li>
+                            <div class="skill-name-percent"><span>Python</span><span class="perc">90%</span></div>
+                            <div class="progress-bar"><div class="progress-fill" style="width: 90%"></div></div>
+                        </li>
+                        <li>
+                            <div class="skill-name-percent"><span>SQL</span><span class="perc">95%</span></div>
+                            <div class="progress-bar"><div class="progress-fill" style="width: 95%"></div></div>
+                        </li>
+                        <li>
+                            <div class="skill-name-percent"><span>PySpark</span><span class="perc">85%</span></div>
+                            <div class="progress-bar"><div class="progress-fill" style="width: 85%"></div></div>
+                        </li>
+			<li>
+                            <div class="skill-name-percent"><span>Java</span><span class="perc">75%</span></div>
+                            <div class="progress-bar"><div class="progress-fill" style="width: 75%"></div></div>
+                        </li>     
+                        <li>
+                            <div class="skill-name-percent"><span>JavaScript & HTML/CSS</span><span class="perc">80%</span></div>
+                            <div class="progress-bar"><div class="progress-fill" style="width: 80%"></div></div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Skill Category: Cloud & Data Engineering -->
+                <div class="skill-card">
+                    <div class="skill-card-icon">
+                        <i class="fa-solid fa-database"></i>
+                    </div>
+                    <h3>Cloud & Data Engineering</h3>
+                    <ul class="skill-list">
+                        <li>
+                            <div class="skill-name-percent"><span>ETL/ELT Pipelines</span><span class="perc">90%</span></div>
+                            <div class="progress-bar"><div class="progress-fill" style="width: 90%"></div></div>
+                        </li>
+                        <li>
+                            <div class="skill-name-percent"><span>Azure Data Factory</span><span class="perc">85%</span></div>
+                            <div class="progress-bar"><div class="progress-fill" style="width: 85%"></div></div>
+                        </li>
+                        <li>
+                            <div class="skill-name-percent"><span>Microsoft Fabric</span><span class="perc">85%</span></div>
+                            <div class="progress-bar"><div class="progress-fill" style="width: 85%"></div></div>
+                        </li>
+                        <li>
+                            <div class="skill-name-percent"><span>Azure Databricks & Spark</span><span class="perc">85%</span></div>
+                            <div class="progress-bar"><div class="progress-fill" style="width: 85%"></div></div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Skill Category: Azure Data Platform -->
+                <div class="skill-card">
+                    <div class="skill-card-icon">
+                        <i class="fa-brands fa-microsoft"></i>
+                    </div>
+                    <h3>Azure Data Platform</h3>
+                    <ul class="skill-list">
+                        <li>
+                            <div class="skill-name-percent"><span>Azure Data Lake Storage Gen2</span><span class="perc">85%</span></div>
+                            <div class="progress-bar"><div class="progress-fill" style="width: 85%"></div></div>
+                        </li>
+                        <li>
+                            <div class="skill-name-percent"><span>Azure SQL Database</span><span class="perc">85%</span></div>
+                            <div class="progress-bar"><div class="progress-fill" style="width: 85%"></div></div>
+                        </li>
+                        <li>
+                            <div class="skill-name-percent"><span>Azure Synapse Analytics</span><span class="perc">80%</span></div>
+                            <div class="progress-bar"><div class="progress-fill" style="width: 80%"></div></div>
+                        </li>
+                        <li>
+                            <div class="skill-name-percent"><span>Data Modeling & Warehousing</span><span class="perc">85%</span></div>
+                            <div class="progress-bar"><div class="progress-fill" style="width: 85%"></div></div>
+                        </li>
+                    </ul>
+                </div>
+                <!-- Skill Category: Tools & Environment-->
+                <div class="skill-card">
+                    <div class="skill-card-icon">
+                        <i class="fa-solid fa-screwdriver-wrench"></i>
+                    </div>
+                    <h3>Tools & Environment</h3>
+                    <ul class="skill-list">
+			<li>
+            <div class="skill-name-percent"><span>Apache Spark</span><span class="perc">85%</span></div>
+            <div class="progress-bar"><div class="progress-fill" style="width: 85%"></div></div>
+        		</li>
+                        <li>
+                            <div class="skill-name-percent"><span>Git & GitHub</span><span class="perc">90%</span></div>
+                            <div class="progress-bar"><div class="progress-fill" style="width: 90%"></div></div>
+                        </li>
+                        <li>
+                            <div class="skill-name-percent"><span>Docker</span><span class="perc">75%</span></div>
+                            <div class="progress-bar"><div class="progress-fill" style="width: 75%"></div></div>
+                        </li>
+                        <li>
+                            <div class="skill-name-percent"><span>Power BI</span><span class="perc">85%</span></div>
+                            <div class="progress-bar"><div class="progress-fill" style="width: 85%"></div></div>
+                        </li>
+                        <li>
+                            <div class="skill-name-percent"><span>Linux (Ubuntu, Kali)</span><span class="perc">80%</span></div>
+                            <div class="progress-bar"><div class="progress-fill" style="width: 80%"></div></div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Work Experience Section -->
+    <section id="experience" class="section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">My Professional Timeline</span>
+                <h2 class="section-title">Work Experience</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="timeline reveal">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">Jan 2026 – Jun 2026</div>
+                    <div class="timeline-content">
+                        <div class="timeline-badge">Internship</div>
+                        <h3 class="role-title">Data Engineering Intern</h3>
+                        <h4 class="company-name"><i class="fa-solid fa-building"></i> Donut Tech Pvt Ltd</h4>
+                        <ul class="experience-bullets">
+    			<li>Developed and optimized data processing workflows using Python and SQL to transform, validate, and manage structured data for business applications.</li>
+    			<li>Supported ETL/ELT processes by performing data extraction, transformation, validation, and loading while ensuring data quality and consistency.</li>
+   			<li>Collaborated with cross-functional teams to troubleshoot data-related issues, optimize SQL queries, and improve the performance and reliability of data-driven applications.</li>
+    			<li>Gained hands-on experience in database management, data integration, workflow automation, and modern data engineering practices in a professional IT environment.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section id="projects" class="section alt-bg">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">My Engineering Creations</span>
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="projects-grid reveal">
+
+                <!-- Project 9: Metadata-Driven Retail Analytics Data Platform -->
+                <div class="project-card">
+                    <div class="project-img-wrapper">
+                        <div class="project-fallback-img proj-retail">
+                            <i class="fa-solid fa-store project-graphic-icon"></i>
+                            <div class="overlay-grad"></div>
+                        </div>
+                        <span class="project-tag">Data Engineering & Analytics</span>
+                    </div>
+                    <div class="project-info">
+                        <h3>Metadata-Driven Retail Analytics Data Platform</h3>
+                        <p class="project-desc">
+                            A metadata-driven data platform for retail analytics, leveraging config-based ETL pipelines to dynamically ingest, transform, and serve sales, inventory, and customer behavior data for actionable retail intelligence.
+                        </p>
+                        <div class="project-details-list">
+                            <span><i class="fa-solid fa-check"></i> Metadata-driven dynamic pipeline orchestration</span>
+                            <span><i class="fa-solid fa-check"></i> Medallion architecture (Bronze → Silver → Gold)</span>
+                            <span><i class="fa-solid fa-check"></i> Retail KPI dashboards & self-service analytics</span>
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-pill">Azure Data Factory</span>
+                            <span class="tech-pill">Databricks</span>
+                            <span class="tech-pill">Apache Spark</span>
+                            <span class="tech-pill">Delta Lake</span>
+                            <span class="tech-pill">Python</span>
+                            <span class="tech-pill">Power BI</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Lokesh-MCA-12/Metadata-Driven-Retail-Analytics-Data-Platform" class="btn btn-small" target="_blank" rel="noopener noreferrer">
+                                <i class="fa-brands fa-github"></i> Code Repo
+                            </a>
+				<a href="https://youtu.be/zWnf59MFM-E?si=eXrZWZgN7mblyMF3" class="btn btn-small btn-outline-small">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 8: End-to-End E-Commerce Lakehouse Analytics Platform -->
+                <div class="project-card">
+                    <div class="project-img-wrapper">
+                        <div class="project-fallback-img proj-ecommerce">
+                            <i class="fa-solid fa-cart-shopping project-graphic-icon"></i>
+                            <div class="overlay-grad"></div>
+                        </div>
+                        <span class="project-tag">Lakehouse & Data Engineering</span>
+                    </div>
+                    <div class="project-info">
+                        <h3>End-to-End E-Commerce Lakehouse Analytics Platform</h3>
+                        <p class="project-desc">
+                            A fully end-to-end Lakehouse architecture for e-commerce analytics, built on Azure and Microsoft Fabric. Ingests raw transactional data, applies multi-layer transformations, and delivers rich analytics on orders, revenue, and customer trends.
+                        </p>
+                        <div class="project-details-list">
+                            <span><i class="fa-solid fa-check"></i> End-to-end lakehouse on Microsoft Fabric & Azure</span>
+                            <span><i class="fa-solid fa-check"></i> Automated ELT pipelines with data quality checks</span>
+                            <span><i class="fa-solid fa-check"></i> Real-time e-commerce KPI reporting & dashboards</span>
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-pill">Microsoft Fabric</span>
+                            <span class="tech-pill">Azure Synapse</span>
+                            <span class="tech-pill">PySpark</span>
+                            <span class="tech-pill">Delta Lake</span>
+                            <span class="tech-pill">SQL</span>
+                            <span class="tech-pill">Power BI</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Lokesh-MCA-12/End-to-End-E-Commerce-Lakehouse-Analytics-Platform" class="btn btn-small" target="_blank" rel="noopener noreferrer">
+                                <i class="fa-brands fa-github"></i> Code Repo
+                            </a>
+				<a href="https://youtu.be/oSTURVAwRHg?si=Ro8JsEnJE989s2hQ" class="btn btn-small btn-outline-small">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>  
+
+                <!-- Project 7: Carbon Metrics Portal System -->
+                <div class="project-card">
+                    <div class="project-img-wrapper">
+                        <div class="project-fallback-img proj-carbon">
+                            <i class="fa-solid fa-leaf project-graphic-icon"></i>
+                            <div class="overlay-grad"></div>
+                        </div>
+                        <span class="project-tag">Data Engineering & Sustainability</span>
+                    </div>
+                    <div class="project-info">
+                        <h3>Carbon Metrics Portal System</h3>
+                        <p class="project-desc">
+                            A data-driven sustainability portal that tracks, aggregates, and visualizes carbon emissions metrics across organizational units. Enables teams to monitor their carbon footprint, set reduction targets, and generate compliance-ready reports.
+                        </p>
+                        <div class="project-details-list">
+                            <span><i class="fa-solid fa-check"></i> Carbon emissions ingestion & aggregation pipelines</span>
+                            <span><i class="fa-solid fa-check"></i> Interactive sustainability dashboards & trend analysis</span>
+                            <span><i class="fa-solid fa-check"></i> Target-setting engine with automated compliance reports</span>
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-pill">Python</span>
+                            <span class="tech-pill">Azure</span>
+                            <span class="tech-pill">SQL</span>
+                            <span class="tech-pill">Power BI</span>
+                            <span class="tech-pill">Pandas</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Lokesh-MCA-12/Carbon-Metrics-Portal" class="btn btn-small" target="_blank" rel="noopener noreferrer">
+                                <i class="fa-brands fa-github"></i> Code Repo
+                            </a>
+ 			    <a href="https://youtu.be/XZkMJK8J8xg?si=hmv05W8g5EKAZVxb" class="btn btn-small btn-outline-small">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+ 		<!-- Project 6: End-to-End IntelliPipe Lakehouse -->
+                <div class="project-card">
+                    <div class="project-img-wrapper">
+                        <div class="project-fallback-img proj-intellipipe">
+                            <i class="fa-solid fa-pipe-section project-graphic-icon"></i>
+                            <div class="overlay-grad"></div>
+                        </div>
+                        <span class="project-tag">Lakehouse & Data Pipelines</span>
+                    </div>
+                    <div class="project-info">
+                        <h3>End-to-End IntelliPipe Lakehouse</h3>
+                        <p class="project-desc">
+                            IntelliPipe is an intelligent, end-to-end Lakehouse pipeline system that automates data ingestion, transformation, and serving layers using modern cloud-native tools — delivering analytics-ready datasets with minimal latency.
+                        </p>
+                        <div class="project-details-list">
+                            <span><i class="fa-solid fa-check"></i> Intelligent automated ingestion & transformation layers</span>
+                            <span><i class="fa-solid fa-check"></i> Cloud-native lakehouse with Delta format storage</span>
+                            <span><i class="fa-solid fa-check"></i> Optimized serving layer for low-latency analytics</span>
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-pill">Azure Data Lake</span>
+                            <span class="tech-pill">Databricks</span>
+                            <span class="tech-pill">Apache Spark</span>
+                            <span class="tech-pill">Delta Lake</span>
+                            <span class="tech-pill">Python</span>
+                            <span class="tech-pill">Azure DevOps</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Lokesh-MCA-12/IntelliPipe-Lakehouse" class="btn btn-small" target="_blank" rel="noopener noreferrer">
+                                <i class="fa-brands fa-github"></i> Code Repo
+                            </a>
+			    <a href="https://youtu.be/O780p41aWiY?si=QbnQT9PcaEWjmUST" class="btn btn-small btn-outline-small">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5: Traffic Management -->
+                <div class="project-card">
+                    <div class="project-img-wrapper">
+                        <!-- Abstract Visual Design representing traffic/nodes using gradient and icons -->
+                        <div class="project-fallback-img proj-traffic">
+                            <i class="fa-solid fa-car-side project-graphic-icon"></i>
+                            <div class="overlay-grad"></div>
+                        </div>
+                        <span class="project-tag">Computer Vision & ML</span>
+                    </div>
+                    <div class="project-info">
+                        <h3>AI-Driven Traffic Management & Automated Violation Detection</h3>
+                        <p class="project-desc">
+                            Designed and coded a real-time smart traffic surveillance prototype utilizing AI and Computer Vision models. The system autonomously monitors traffic streams, flagging violations such as signal jumping, lane splitting, and over-speeding.
+                        </p>
+                        <div class="project-details-list">
+                            <span><i class="fa-solid fa-check"></i> E-Challan automation for instant ticketing</span>
+                            <span><i class="fa-solid fa-check"></i> Integrated computer vision (OpenCV) detection</span>
+                            <span><i class="fa-solid fa-check"></i> Streamlined administrative violation review</span>
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-pill">Python</span>
+                            <span class="tech-pill">OpenCV</span>
+                            <span class="tech-pill">Machine Learning</span>
+                            <span class="tech-pill">SQL</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Lokesh-MCA-12/AI-Driven-Smart-Traffic-Management-and-Automation-Violation-Detection-with-E-Challan-System" class="btn btn-small" target="_blank" rel="noopener noreferrer">
+                                <i class="fa-brands fa-github"></i> Code Repo
+                            </a>
+                            <a href="https://youtu.be/b8c1UhwonZU" class="btn btn-small btn-outline-small">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4: Anomaly Detection -->
+                <div class="project-card">
+                    <div class="project-img-wrapper">
+                        <!-- Abstract Visual Design representing anomaly streams -->
+                        <div class="project-fallback-img proj-anomaly">
+                            <i class="fa-solid fa-chart-line project-graphic-icon"></i>
+                            <div class="overlay-grad"></div>
+                        </div>
+                        <span class="project-tag">Data Pipelines & ML</span>
+                    </div>
+                    <div class="project-info">
+                        <h3>Intelligent Real-Time Anomaly Detection System</h3>
+                        <p class="project-desc">
+                            Built an automated system tailored for continuous analysis of live streaming datasets. Uses machine learning models to detect mathematical outliers or unusual system logs, triggering prompt notifications and mitigations.
+                        </p>
+                        <div class="project-details-list">
+                            <span><i class="fa-solid fa-check"></i> Designed high-volume streaming data pipelines</span>
+                            <span><i class="fa-solid fa-check"></i> ML classification models with optimized thresholds</span>
+                            <span><i class="fa-solid fa-check"></i> High-frequency alerts improving response latency</span>
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-pill">Python</span>
+                            <span class="tech-pill">Pandas</span>
+                            <span class="tech-pill">Scikit-Learn</span>
+                            <span class="tech-pill">Docker</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Lokesh-MCA-12/Intelligent-Real-Time-Anomaly-Detection" class="btn btn-small" target="_blank" rel="noopener noreferrer">
+                                <i class="fa-brands fa-github"></i> Code Repo
+                            </a>
+                            <a href="https://youtu.be/JHmHue4c3KU" class="btn btn-small btn-outline-small">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: AI-Powered Traffic Management System -->
+                <div class="project-card">
+                    <div class="project-img-wrapper">
+                        <!-- Abstract Visual Design representing AI traffic management -->
+                        <div class="project-fallback-img proj-ai-traffic">
+                            <i class="fa-solid fa-traffic-light project-graphic-icon"></i>
+                            <div class="overlay-grad"></div>
+                        </div>
+                        <span class="project-tag">AI & Computer Vision</span>
+                    </div>
+                    <div class="project-info">
+                        <h3>AI-Powered Traffic Management System</h3>
+                        <p class="project-desc">
+                            Developed an AI-Powered Traffic Management System leveraging Computer Vision, Deep Learning, and Predictive Analytics to monitor and optimize traffic flow, predict congestion patterns, and optimize signal control.
+                        </p>
+                        <div class="project-details-list">
+                            <span><i class="fa-solid fa-check"></i> Real-time vehicle detection & classification</span>
+                            <span><i class="fa-solid fa-check"></i> Dynamic traffic signal optimization algorithms</span>
+                            <span><i class="fa-solid fa-check"></i> Traffic violation detection & interactive analytics</span>
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-pill">Python</span>
+                            <span class="tech-pill">OpenCV</span>
+                            <span class="tech-pill">YOLO</span>
+                            <span class="tech-pill">Flask</span>
+                            <span class="tech-pill">MySQL</span>
+                            <span class="tech-pill">Power BI</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Lokesh-MCA-12/AI-Powered-Traffic-Management-System" class="btn btn-small" target="_blank" rel="noopener noreferrer">
+                                <i class="fa-brands fa-github"></i> Code Repo
+                            </a>
+                            <a href="https://youtu.be/Hhqq7vz_2dY" class="btn btn-small btn-outline-small">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: Smart Toll Management Dashboard -->
+                <div class="project-card">
+                    <div class="project-img-wrapper">
+                        <!-- Abstract Visual Design representing toll management dashboard -->
+                        <div class="project-fallback-img proj-toll">
+                            <i class="fa-solid fa-table-columns project-graphic-icon"></i>
+                            <div class="overlay-grad"></div>
+                        </div>
+                        <span class="project-tag">Data Engineering & Analytics</span>
+                    </div>
+                    <div class="project-info">
+                        <h3>Smart Toll Management Dashboard</h3>
+                        <p class="project-desc">
+                            Designed and built an interactive dashboard to monitor vehicle classification, toll lane activity, and revenue collections in real-time, enabling operators and admins to make data-driven decisions.
+                        </p>
+                        <div class="project-details-list">
+                            <span><i class="fa-solid fa-check"></i> Live monitoring of vehicle transactions & flow</span>
+                            <span><i class="fa-solid fa-check"></i> Advanced revenue management and predictive analytics</span>
+                            <span><i class="fa-solid fa-check"></i> Automated event alerts & secure role-based access</span>
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-pill">React.js</span>
+                            <span class="tech-pill">Python (Flask)</span>
+                            <span class="tech-pill">Node.js</span>
+                            <span class="tech-pill">PostgreSQL</span>
+                            <span class="tech-pill">MySQL</span>
+                            <span class="tech-pill">Power BI</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Lokesh-MCA-12/Smart-Toll-Management-Dashboard" class="btn btn-small" target="_blank" rel="noopener noreferrer">
+                                <i class="fa-brands fa-github"></i> Code Repo
+                            </a>
+                            <a href="https://youtu.be/eeDW_sXam9A" class="btn btn-small btn-outline-small">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 1: Fitness App with Workout, Diet & Motivation -->
+                <div class="project-card">
+                    <div class="project-img-wrapper">
+                        <!-- Abstract Visual Design representing fitness app -->
+                        <div class="project-fallback-img proj-fitness">
+                            <i class="fa-solid fa-dumbbell project-graphic-icon"></i>
+                            <div class="overlay-grad"></div>
+                        </div>
+                        <span class="project-tag">Full-Stack Web App</span>
+                    </div>
+                    <div class="project-info">
+                        <h3>Fitness App with Workout, Diet & Motivation</h3>
+                        <p class="project-desc">
+                            Developed a user-centric fitness tracking application offering customized workout plans, nutritional meal recommendations, and a daily motivational engine to promote healthy habit-building.
+                        </p>
+                        <div class="project-details-list">
+                            <span><i class="fa-solid fa-check"></i> Personalized exercise plans & diet suggestions</span>
+                            <span><i class="fa-solid fa-check"></i> Progress logging and analytics with custom charts</span>
+                            <span><i class="fa-solid fa-check"></i> Daily inspirational quotes and goal notifications</span>
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-pill">React.js</span>
+                            <span class="tech-pill">Node.js</span>
+                            <span class="tech-pill">Python</span>
+                            <span class="tech-pill">MySQL</span>
+                            <span class="tech-pill">MongoDB</span>
+                            <span class="tech-pill">Bootstrap</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Lokesh-MCA-12/Fitness-App-With-Workout-Diet-Motivation" class="btn btn-small" target="_blank" rel="noopener noreferrer">
+                                <i class="fa-brands fa-github"></i> Code Repo
+                            </a>
+                            <a href="https://youtu.be/00drk8F0yws?si=Y8qoHb8F6ugbybEX" class="btn btn-small btn-outline-small">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">Academic Credentials</span>
+                <h2 class="section-title">Education</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="education-grid reveal">
+                <!-- Degree 1: MCA -->
+                <div class="education-card">
+                    <div class="edu-icon">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+                    <div class="edu-details">
+                        <span class="edu-duration"><i class="fa-regular fa-calendar-days"></i> 2024 – 2026</span>
+                        <h3>Master of Computer Applications (MCA)</h3>
+                        <h4>SRM Valliammai Engineering College</h4>
+                        <p class="edu-university">Affiliated with Anna University</p>
+                        <div class="edu-score">
+                            <span class="score-badge">CGPA: 9.2 / 10.0</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Degree 2: BCA -->
+                <div class="education-card">
+                    <div class="edu-icon">
+                        <i class="fa-solid fa-user-graduate"></i>
+                    </div>
+                    <div class="edu-details">
+                        <span class="edu-duration"><i class="fa-regular fa-calendar-days"></i> 2021 – 2024</span>
+                        <h3>Bachelor of Computer Applications (BCA)</h3>
+                        <h4>Dr. M.G.R. Chockalingam Arts College</h4>
+                        <p class="edu-university">Affiliated with Thiruvalluvar University</p>
+                        <div class="edu-score">
+                            <span class="score-badge">CGPA: 7.9 / 10.0</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="section alt-bg">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">My Verified Credentials</span>
+                <h2 class="section-title">Certifications</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <!-- Filter Buttons -->
+            <div class="cert-filters reveal" id="cert-filters">
+                <button class="cert-filter-btn active" data-filter="all">All</button>
+		<button class="cert-filter-btn" data-filter="microsoft">Microsoft / Azure</button>
+                <button class="cert-filter-btn" data-filter="cisco">Cisco</button>
+                <button class="cert-filter-btn" data-filter="databricks">Databricks</button>
+                <button class="cert-filter-btn" data-filter="hackerrank">HackerRank</button>
+                <button class="cert-filter-btn" data-filter="mongodb">MongoDB</button>
+                <button class="cert-filter-btn" data-filter="udemy">Udemy</button>
+                <button class="cert-filter-btn" data-filter="guvi">GUVI</button>
+                <button class="cert-filter-btn" data-filter="other">Others</button>
+            </div>
+
+            <div class="cert-grid reveal" id="cert-grid">
+
+ 		<!-- Microsoft / Azure -->
+		    <div class="cert-card" data-category="microsoft" data-title="Fabric Analytics Engineer Associate (DP-600)">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/Fabric Analytics Engineer Associate (DP-600).png" alt="Fabric Analytics Engineer Associate DP-600" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-brands fa-microsoft"></i> Microsoft Azure</span>
+                        <h4>Fabric Analytics Engineer Associate (DP-600)</h4>
+                    </div>
+                </div>
+
+		<div class="cert-card" data-category="microsoft" data-title="Fabric Data Engineer Associate (DP-700)">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/Fabric Data Engineer Associate (DP-700).png" alt="Fabric Data Engineer Associate DP-700" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-brands fa-microsoft"></i> Microsoft Azure</span>
+                        <h4>Fabric Data Engineer Associate (DP-700)</h4>
+                    </div>
+                </div>
+
+		<div class="cert-card" data-category="microsoft" data-title="SQL Al Developer Associate (DP-800)">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/SQL Al Developer Associate (DP-800).png" alt="SQL Al Developer Associate DP-800" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-brands fa-microsoft"></i> Microsoft Azure</span>
+                        <h4>SQL Al Developer Associate (DP-800)</h4>
+                    </div>
+                </div>
+
+                <div class="cert-card" data-category="microsoft" data-title="Azure Data Fundamentals (DP-900)">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/Azure Data Fundamentals (DP-900).png" alt="Azure Data Fundamentals DP-900" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-brands fa-microsoft"></i> Microsoft Azure</span>
+                        <h4>Azure Data Fundamentals (DP-900)</h4>
+                    </div>
+                </div>
+
+                <div class="cert-card" data-category="microsoft" data-title="Microsoft - Generative AI">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/Microsoft - Generative AI.png" alt="Microsoft Generative AI" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-brands fa-microsoft"></i> Microsoft</span>
+                        <h4>Generative AI</h4>
+                    </div>
+                </div>
+
+                <div class="cert-card" data-category="microsoft" data-title="Microsoft Azure - AI Agent">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/Microsoft Azure - AI Agent.png" alt="Microsoft Azure AI Agent" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-brands fa-microsoft"></i> Microsoft Azure</span>
+                        <h4>AI Agent</h4>
+                    </div>
+                </div>
+
+                <div class="cert-card" data-category="microsoft" data-title="Microsoft Fabric - Apache Spark">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/Microsoft Fabric - Apache Spark.png" alt="Microsoft Fabric Apache Spark" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-brands fa-microsoft"></i> Microsoft Fabric</span>
+                        <h4>Apache Spark</h4>
+                    </div>
+                </div>
+
+                <div class="cert-card" data-category="microsoft" data-title="Microsoft Fabric - Dataflow Gen2">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/Microsoft Fabric - Dataflow Gen2.png" alt="Microsoft Fabric Dataflow Gen2" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-brands fa-microsoft"></i> Microsoft Fabric</span>
+                        <h4>Dataflow Gen2</h4>
+                    </div>
+                </div>
+
+                <div class="cert-card" data-category="microsoft" data-title="Microsoft Fabric - End to End Analytics">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/Microsoft Fabric - End to End Analytics.png" alt="Microsoft Fabric End to End Analytics" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-brands fa-microsoft"></i> Microsoft Fabric</span>
+                        <h4>End to End Analytics</h4>
+                    </div>
+                </div>
+
+                <div class="cert-card" data-category="microsoft" data-title="Microsoft Fabric - Eventhouse">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/Microsoft Fabric - Eventhouse.png" alt="Microsoft Fabric Eventhouse" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-brands fa-microsoft"></i> Microsoft Fabric</span>
+                        <h4>Eventhouse</h4>
+                    </div>
+                </div>
+
+                <div class="cert-card" data-category="microsoft" data-title="Microsoft Fabric - Lakehouses">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/Microsoft Fabric - Lakehouses.png" alt="Microsoft Fabric Lakehouses" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-brands fa-microsoft"></i> Microsoft Fabric</span>
+                        <h4>Lakehouses</h4>
+                    </div>
+                </div>
+
+                <div class="cert-card" data-category="microsoft" data-title="Microsoft Fabric - Orchestrate Processes">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/Microsoft Fabric - Orchestrate Processes.png" alt="Microsoft Fabric Orchestrate Processes" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-brands fa-microsoft"></i> Microsoft Fabric</span>
+                        <h4>Orchestrate Processes</h4>
+                    </div>
+                </div>
+
+                <!-- CISCO -->
+                <div class="cert-card" data-category="cisco" data-title="Cisco - Python Essentials 1">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/CISCO - Python Essentials 1.png" alt="Cisco Python Essentials 1" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-solid fa-building"></i> Cisco</span>
+                        <h4>Python Essentials 1</h4>
+                    </div>
+                </div>
+
+                <div class="cert-card" data-category="cisco" data-title="Cisco - Python Essentials 2">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/CISCO - Python Essentials 2.png" alt="Cisco Python Essentials 2" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-solid fa-building"></i> Cisco</span>
+                        <h4>Python Essentials 2</h4>
+                    </div>
+                </div>
+
+                <div class="cert-card" data-category="cisco" data-title="Cisco - Data Science">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/CISCO - Data Science.png" alt="Cisco Data Science" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-solid fa-building"></i> Cisco</span>
+                        <h4>Data Science</h4>
+                    </div>
+                </div>
+
+                <div class="cert-card" data-category="cisco" data-title="Cisco - Data Analytics Essentials">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/CISCO - Data Analytics Essentials.png" alt="Cisco Data Analytics Essentials" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-solid fa-building"></i> Cisco</span>
+                        <h4>Data Analytics Essentials</h4>
+                    </div>
+                </div>
+
+                <div class="cert-card" data-category="cisco" data-title="Cisco - Networking Basics">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/CISCO - Networking Basics.png" alt="Cisco Networking Basics" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-solid fa-building"></i> Cisco</span>
+                        <h4>Networking Basics</h4>
+                    </div>
+                </div>
+
+                <div class="cert-card" data-category="cisco" data-title="Cisco - Cyber Security">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/CISCO - Cyber Security.jpeg" alt="Cisco Cyber Security" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-solid fa-building"></i> Cisco</span>
+                        <h4>Cyber Security</h4>
+                    </div>
+                </div>
+
+                <div class="cert-card" data-category="cisco" data-title="Cisco - HTML">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/CISCO - HTML.png" alt="Cisco HTML" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-solid fa-building"></i> Cisco</span>
+                        <h4>HTML</h4>
+                    </div>
+                </div>
+
+                <div class="cert-card" data-category="cisco" data-title="Cisco - CSS">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/CISCO - CSS.png" alt="Cisco CSS" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-solid fa-building"></i> Cisco</span>
+                        <h4>CSS</h4>
+                    </div>
+                </div>
+
+                <!-- Databricks -->
+                <div class="cert-card" data-category="databricks" data-title="Databricks - Fundamentals Accreditation">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/Databricks - Fundamentals Accreditation.png" alt="Databricks Fundamentals Accreditation" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-solid fa-database"></i> Databricks</span>
+                        <h4>Fundamentals Accreditation</h4>
+                    </div>
+                </div>
+
+                <div class="cert-card" data-category="databricks" data-title="Databricks - Data Privacy">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/Databricks - Data Privacy.png" alt="Databricks Data Privacy" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-solid fa-database"></i> Databricks</span>
+                        <h4>Data Privacy</h4>
+                    </div>
+                </div>
+
+                <div class="cert-card" data-category="databricks" data-title="Databricks - DevOps Engineering">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/Databricks - DevOps Engineering.png" alt="Databricks DevOps Engineering" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-solid fa-database"></i> Databricks</span>
+                        <h4>DevOps Engineering</h4>
+                    </div>
+                </div>
+
+                <div class="cert-card" data-category="databricks" data-title="Databricks - Deploy Works Lakeflow">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/Databricks - Depoly Works Lakeflow.png" alt="Databricks Deploy Works Lakeflow" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-solid fa-database"></i> Databricks</span>
+                        <h4>Deploy Works Lakeflow</h4>
+                    </div>
+                </div>
+
+                <div class="cert-card" data-category="databricks" data-title="Databricks - Exams Certificate">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/Databricks - Exams Certificate.png" alt="Databricks Exams Certificate" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-solid fa-database"></i> Databricks</span>
+                        <h4>Exams Certificate</h4>
+                    </div>
+                </div>
+
+                <div class="cert-card" data-category="databricks" data-title="Databricks - AWS">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/Databricks - AWS.jpeg" alt="Databricks AWS" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-solid fa-database"></i> Databricks</span>
+                        <h4>AWS</h4>
+                    </div>
+                </div>
+
+                <!-- HackerRank -->
+                <div class="cert-card" data-category="hackerrank" data-title="HackerRank - SQL Basic">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/HackerRank - SQL (Basic).png" alt="HackerRank SQL Basic" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-solid fa-code"></i> HackerRank</span>
+                        <h4>SQL (Basic)</h4>
+                    </div>
+                </div>
+
+                <div class="cert-card" data-category="hackerrank" data-title="HackerRank - SQL Intermediate">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/HackerRank - SQL (Intermediate).png" alt="HackerRank SQL Intermediate" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-solid fa-code"></i> HackerRank</span>
+                        <h4>SQL (Intermediate)</h4>
+                    </div>
+                </div>
+
+                <div class="cert-card" data-category="hackerrank" data-title="HackerRank - SQL Advanced">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/HackerRank - SQL (Advanced).png" alt="HackerRank SQL Advanced" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-solid fa-code"></i> HackerRank</span>
+                        <h4>SQL (Advanced)</h4>
+                    </div>
+                </div>
+
+                <div class="cert-card" data-category="hackerrank" data-title="HackerRank - Software Engineer">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/HackerRank - Software Engineer.png" alt="HackerRank Software Engineer" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-solid fa-code"></i> HackerRank</span>
+                        <h4>Software Engineer</h4>
+                    </div>
+                </div>
+
+                <!-- MongoDB -->
+                <div class="cert-card" data-category="mongodb" data-title="MongoDB - Overview">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/MongoDB - Overview.png" alt="MongoDB Overview" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-solid fa-leaf"></i> MongoDB</span>
+                        <h4>MongoDB Overview</h4>
+                    </div>
+                </div>
+
+                <div class="cert-card" data-category="mongodb" data-title="MongoDB - CRUD Operations">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/MongoDB - CRUD Operations.png" alt="MongoDB CRUD Operations" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-solid fa-leaf"></i> MongoDB</span>
+                        <h4>CRUD Operations</h4>
+                    </div>
+                </div>
+
+                <div class="cert-card" data-category="mongodb" data-title="MongoDB - Aggregation Fundamentals">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/MongoDB - Aggregation Fundamentals.png" alt="MongoDB Aggregation Fundamentals" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-solid fa-leaf"></i> MongoDB</span>
+                        <h4>Aggregation Fundamentals</h4>
+                    </div>
+                </div>
+
+                <div class="cert-card" data-category="mongodb" data-title="MongoDB - Relational to Document Model">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/MongoDB - Relational to Document Model.png" alt="MongoDB Relational to Document Model" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-solid fa-leaf"></i> MongoDB</span>
+                        <h4>Relational to Document Model</h4>
+                    </div>
+                </div>
+
+                <!-- Udemy -->
+                <div class="cert-card" data-category="udemy" data-title="Udemy - AWS">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/Udemy - AWS.png" alt="Udemy AWS" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-solid fa-graduation-cap"></i> Udemy</span>
+                        <h4>AWS</h4>
+                    </div>
+                </div>
+
+                <div class="cert-card" data-category="udemy" data-title="Udemy - Linux">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/Udemy - Linux.png" alt="Udemy Linux" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-solid fa-graduation-cap"></i> Udemy</span>
+                        <h4>Linux</h4>
+                    </div>
+                </div>
+
+                <div class="cert-card" data-category="udemy" data-title="Udemy - Cyber Security">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/Udemy - Cyber Security.png" alt="Udemy Cyber Security" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-solid fa-graduation-cap"></i> Udemy</span>
+                        <h4>Cyber Security</h4>
+                    </div>
+                </div>
+
+                <div class="cert-card" data-category="udemy" data-title="Udemy - CCBIA">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/Udemy - CCBIA.png" alt="Udemy CCBIA" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-solid fa-graduation-cap"></i> Udemy</span>
+                        <h4>CCBIA</h4>
+                    </div>
+                </div>
+
+                <div class="cert-card" data-category="udemy" data-title="Udemy - CKS">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/Udemy - CKS.png" alt="Udemy CKS" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-solid fa-graduation-cap"></i> Udemy</span>
+                        <h4>CKS</h4>
+                    </div>
+                </div>
+
+                <div class="cert-card" data-category="udemy" data-title="Udemy - Copilot">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/Udemy - Copilot.png" alt="Udemy Copilot" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-solid fa-graduation-cap"></i> Udemy</span>
+                        <h4>Copilot</h4>
+                    </div>
+                </div>
+
+                <div class="cert-card" data-category="udemy" data-title="Udemy - Java and C++">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/Udemy - Java and C++.jpeg" alt="Udemy Java and C++" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-solid fa-graduation-cap"></i> Udemy</span>
+                        <h4>Java and C++</h4>
+                    </div>
+                </div>
+
+                <div class="cert-card" data-category="udemy" data-title="Udemy - Legend Artist">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/Udemy - Legend Artist.png" alt="Udemy Legend Artist" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-solid fa-graduation-cap"></i> Udemy</span>
+                        <h4>Legend Artist</h4>
+                    </div>
+                </div>
+
+                <div class="cert-card" data-category="udemy" data-title="Udemy - Cyber">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/Udemy - Cyber.png" alt="Udemy Cyber" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-solid fa-graduation-cap"></i> Udemy</span>
+                        <h4>Cyber</h4>
+                    </div>
+                </div>
+<!-- Udemy - New certs -->
+                <div class="cert-card" data-category="udemy" data-title="Udemy - MERN Stack">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/Udemy - MERN Stack.png" alt="Udemy MERN Stack" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-solid fa-graduation-cap"></i> Udemy</span>
+                        <h4>MERN Stack</h4>
+                    </div>
+                </div>
+
+                <div class="cert-card" data-category="udemy" data-title="Udemy - MS Office">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/Udemy - MS Office.png" alt="Udemy MS Office" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-solid fa-graduation-cap"></i> Udemy</span>
+                        <h4>MS Office</h4>
+                    </div>
+                </div>
+
+                <div class="cert-card" data-category="udemy" data-title="Udemy - MySQL">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/Udemy - MYSQL.png" alt="Udemy MySQL" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-solid fa-graduation-cap"></i> Udemy</span>
+                        <h4>MySQL</h4>
+                    </div>
+                </div>
+
+                <div class="cert-card" data-category="udemy" data-title="Udemy - Microservice">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/Udemy - Microservice.png" alt="Udemy Microservice" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-solid fa-graduation-cap"></i> Udemy</span>
+                        <h4>Microservice</h4>
+                    </div>
+                </div>
+
+                <div class="cert-card" data-category="udemy" data-title="Udemy - MySQL Beginner">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/Udemy - MySQL BEG.png" alt="Udemy MySQL Beginner" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-solid fa-graduation-cap"></i> Udemy</span>
+                        <h4>MySQL Beginner</h4>
+                    </div>
+                </div>
+
+                <div class="cert-card" data-category="udemy" data-title="Udemy - Networking (CISCO)">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/Udemy - Networking (CISCO).png" alt="Udemy Networking CISCO" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-solid fa-graduation-cap"></i> Udemy</span>
+                        <h4>Networking (CISCO)</h4>
+                    </div>
+                </div>
+
+                <div class="cert-card" data-category="udemy" data-title="Udemy - Python Beginner">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/Udemy - PYTHON BEG.jpeg" alt="Udemy Python Beginner" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-solid fa-graduation-cap"></i> Udemy</span>
+                        <h4>Python Beginner</h4>
+                    </div>
+                </div>
+
+                <div class="cert-card" data-category="udemy" data-title="Udemy - Prompt Engineering">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/Udemy - Prompt Engineering.png" alt="Udemy Prompt Engineering" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-solid fa-graduation-cap"></i> Udemy</span>
+                        <h4>Prompt Engineering</h4>
+                    </div>
+                </div>
+
+                <div class="cert-card" data-category="udemy" data-title="Udemy - Python App Development">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/Udemy - Python App Developemnt.png" alt="Udemy Python App Development" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-solid fa-graduation-cap"></i> Udemy</span>
+                        <h4>Python App Development</h4>
+                    </div>
+                </div>
+
+                <div class="cert-card" data-category="udemy" data-title="Udemy - Python and Django">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/Udemy - Python and Django.png" alt="Udemy Python and Django" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-solid fa-graduation-cap"></i> Udemy</span>
+                        <h4>Python and Django</h4>
+                    </div>
+                </div>
+
+                <div class="cert-card" data-category="udemy" data-title="Udemy - Python and Tensorflow">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/Udemy - Python and Tensorflow.png" alt="Udemy Python and Tensorflow" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-solid fa-graduation-cap"></i> Udemy</span>
+                        <h4>Python and Tensorflow</h4>
+                    </div>
+                </div>
+
+                <!-- GUVI -->
+                <div class="cert-card" data-category="guvi" data-title="GUVI - Python">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/GUVI - PYTHON.jpg" alt="GUVI Python" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-solid fa-award"></i> GUVI</span>
+                        <h4>Python</h4>
+                    </div>
+                </div>
+
+                <div class="cert-card" data-category="guvi" data-title="GUVI - Big Data">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/GUVI - BIG DATA.jpeg" alt="GUVI Big Data" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-solid fa-award"></i> GUVI</span>
+                        <h4>Big Data</h4>
+                    </div>
+                </div>
+
+                <div class="cert-card" data-category="guvi" data-title="GUVI - ChatGPT">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/GUVI - CHATGPT.jpg" alt="GUVI ChatGPT" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-solid fa-award"></i> GUVI</span>
+                        <h4>ChatGPT</h4>
+                    </div>
+                </div>
+
+                <!-- Others: Intellipaat -->
+                <div class="cert-card" data-category="other" data-title="Intellipaat - SQL">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/Intellipaat Academy - SQL.png" alt="Intellipaat SQL" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-solid fa-school"></i> Intellipaat</span>
+                        <h4>SQL</h4>
+                    </div>
+                </div>
+
+		<!-- Others: Learning -->
+                <div class="cert-card" data-category="other" data-title="Learning - Prompt Engineering">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/Learning - Prompt Engineering.png" alt="Prompt Engineering" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-solid fa-lightbulb"></i> Learning</span>
+                        <h4>Prompt Engineering</h4>
+                    </div>
+                </div>
+
+                <div class="cert-card" data-category="other" data-title="Learning - SQL Programming">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/Learning - SQL Programming.png" alt="SQL Programming" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-solid fa-lightbulb"></i> Learning</span>
+                        <h4>SQL Programming</h4>
+                    </div>
+                </div>
+
+		<div class="cert-card" data-category="other" data-title="Learning - Python Programming">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/Learning - Python Programming.png" alt="Python Programming" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-solid fa-lightbulb"></i> Learning</span>
+                        <h4>Python Programming</h4>
+                    </div>
+                </div>
+
+                <!-- IIT Bombay -->
+                <div class="cert-card" data-category="other" data-title="IIT Bombay - Python">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/IIT Bombay - Python.jpeg" alt="IIT Bombay Python" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-solid fa-university"></i> IIT Bombay</span>
+                        <h4>Python</h4>
+                    </div>
+                </div>
+		<!-- SRM VEC -->
+		<div class="cert-card" data-category="other" data-title="SRM VEC - Java">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/SRM VEC - JAVA.jpeg" alt="SRM VEC Java" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-solid fa-university"></i> SRM VEC</span>
+                        <h4>Java</h4>
+                    </div>
+                </div>
+
+                <div class="cert-card" data-category="other" data-title="SRM VEC - Linux">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/SRM VEC - Linux.jpeg" alt="SRM VEC Linux" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-solid fa-university"></i> SRM VEC</span>
+                        <h4>Linux</h4>
+                    </div>
+                </div>
+		<!-- CyberShikshaa -->
+                <div class="cert-card" data-category="other" data-title="CyberShikshaa - Fundamentals">
+                    <div class="cert-img-wrapper">
+                        <img src="Certification/CyberShikshaa Fundamentals.png" alt="CyberShikshaa Fundamentals" loading="lazy">
+                        <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-issuer"><i class="fa-solid fa-shield-halved"></i> CyberShikshaa</span>
+                        <h4>Fundamentals</h4>
+                    </div>
+                </div>
+
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div class="cert-lightbox" id="cert-lightbox" role="dialog" aria-modal="true" aria-label="Certificate viewer">
+        <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+        <div class="lightbox-content">
+            <button class="lightbox-close" id="lightbox-close" aria-label="Close certificate viewer"><i class="fa-solid fa-xmark"></i></button>
+            <button class="lightbox-prev" id="lightbox-prev" aria-label="Previous certificate"><i class="fa-solid fa-chevron-left"></i></button>
+            <img src="" alt="" id="lightbox-img" class="lightbox-img">
+            <button class="lightbox-next" id="lightbox-next" aria-label="Next certificate"><i class="fa-solid fa-chevron-right"></i></button>
+            <div class="lightbox-title" id="lightbox-title"></div>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section alt-bg">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">Let's Connect</span>
+                <h2 class="section-title">Contact Me</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="contact-wrapper reveal">
+                <!-- Contact Info Column -->
+                <div class="contact-info-panel">
+                    <h3>Get in Touch</h3>
+                    <p class="contact-intro">
+                        Whether you are looking to hire a dedicated intern, build a new data/AI project, or just want to chat about tech—feel free to drop a message. I'll get back to you as soon as possible!
+                    </p>
+                    
+                    <div class="contact-info-list">
+                        <a href="mailto:lokeshdeveloper12@gmail.com" class="contact-info-item" aria-label="Email Lokesh">
+                            <div class="contact-info-icon">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div class="contact-info-content">
+                                <span>Email Me</span>
+                                <p>lokeshdeveloper12@gmail.com</p>
+                            </div>
+                        </a>
+
+                        <a href="tel:+917010915557" class="contact-info-item" aria-label="Call Lokesh">
+                            <div class="contact-info-icon">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div class="contact-info-content">
+                                <span>Call Me</span>
+                                <p>+91 70109 15557</p>
+                            </div>
+                        </a>
+
+                        <a href="https://maps.google.com/?q=Tamil+Nadu,+India" target="_blank" rel="noopener noreferrer" class="contact-info-item" aria-label="Lokesh's Location on Google Maps">
+                            <div class="contact-info-icon">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div class="contact-info-content">
+                                <span>Location</span>
+                                <p>Karnataka, India</p>
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="contact-socials">
+                        <h4>Follow My Work</h4>
+                        <div class="social-links">
+                            <a href="https://github.com/Lokesh-MCA-12" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub">
+                                <i class="fa-brands fa-github"></i>
+                            </a>
+                            <a href="https://www.linkedin.com/in/lokesh-10122003-r" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn">
+                                <i class="fa-brands fa-linkedin-in"></i>
+                            </a>
+                            <a href="https://www.instagram.com/lookeshh_?igsh=MW5udzhmMWRtNjZqcQ==" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Instagram">
+                                <i class="fa-brands fa-instagram"></i>
+                            </a>
+                            <a href="https://x.com/Lokeshravi03" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="X (Twitter)">
+                                <i class="fa-brands fa-x-twitter"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form Column -->
+                <div class="contact-form-panel">
+                    <h3>Send Message</h3>
+                    <form id="contact-form" class="contact-form" action="https://formspree.io/f/mdavjgap" method="POST" autocomplete="off">
+                        <div class="form-group-row">
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+                                <input type="text" id="name" name="name" required placeholder="John Doe">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Your Email</label>
+                                <input type="email" id="email" name="email" required placeholder="john@example.com">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" required placeholder="Project Inquiry / Job Opportunity">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required placeholder="Hi Lokesh, I'd like to talk about..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block" id="form-submit-btn">
+                            <span>Send Message</span> <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                        <div class="form-response-msg" id="form-response-msg"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; 2026 Lokesh R. All rights reserved.</p>
+            <p class="footer-tagline">Designed with <i class="fa-solid fa-heart accent-text"></i> for Technical Excellence.</p>
+            <button class="scroll-to-top" id="scroll-to-top" aria-label="Scroll to top">
+                <i class="fa-solid fa-arrow-up"></i>
+            </button>
+        </div>
+    </footer>
+
+    <!-- JavaScript Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
